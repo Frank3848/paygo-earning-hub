@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Gift, X, CreditCard, Phone, Wallet, Zap, HelpCircle, Eye, EyeOff, Users, ChevronRight, ChevronLeft, ArrowUpRight, Bell, LogOut, Check, User, ArrowDownLeft, Wifi, ShoppingBag } from 'lucide-react';
+import { Gift, CreditCard, Phone, Wallet, Zap, HelpCircle, Eye, EyeOff, Users, ChevronRight, ChevronLeft, ArrowUpRight, Bell, LogOut, Check, User, ArrowDownLeft, Wifi, ShoppingBag } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Dialog, DialogContent } from '@/components/ui/dialog';
+import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 
 import { UpgradeDrawer } from '@/components/UpgradeDrawer';
 import { BottomNav } from '@/components/BottomNav';
@@ -452,15 +452,9 @@ const Home = () => {
           <div className="bg-white rounded-2xl overflow-hidden">
             {/* Gradient Header */}
             <div className="bg-gradient-to-r from-orange-400 via-pink-500 to-pink-600 p-6 relative">
-              <button 
-                onClick={handleCloseOnboarding}
-                className="absolute top-4 right-4 text-white/80 hover:text-white"
-              >
-                <X className="h-6 w-6" />
-              </button>
-              <h2 className="text-2xl font-bold text-white mb-2">
+              <DialogTitle className="text-2xl font-bold text-white mb-2">
                 Welcome to PayGo{firstName ? `, ${firstName}` : ''}!
-              </h2>
+              </DialogTitle>
               <p className="text-white/90 text-sm mb-4">
                 Step {currentStep} of {totalSteps}
               </p>

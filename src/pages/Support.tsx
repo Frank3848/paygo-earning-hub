@@ -15,7 +15,7 @@ const Support = () => {
   };
 
   const handleWhatsApp = () => {
-    window.open('https://whatsapp.com/channel/0029VbC26CNIyPtZ6INWW90U', '_blank');
+    window.open('https://whatsapp.com/channel/0029VbEVbWh0G0XnOrTjl60K', '_blank');
   };
 
   return (

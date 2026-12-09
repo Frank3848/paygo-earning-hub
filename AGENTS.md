@@ -1,0 +1,1 @@
+- Keep checks for exact payment destinations in Node's built-in test runner so the recipient details stay verified without adding dependencies.
