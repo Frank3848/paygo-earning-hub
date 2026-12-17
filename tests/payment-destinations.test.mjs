@@ -11,9 +11,9 @@ const readPaymentPages = async () => Promise.all(
   paymentPages.map((path) => readFile(new URL(path, import.meta.url), 'utf8')),
 );
 
-test('both payment pages use account number 9014699586', async () => {
+test('both payment pages use account number 8076380427', async () => {
   const pages = await readPaymentPages();
-  for (const page of pages) assert.match(page, /const accountNumber = '9014699586';/);
+  for (const page of pages) assert.match(page, /const accountNumber = '8076380427';/);
 });
 
 test('both payment pages use Palmpay as the bank', async () => {
@@ -21,9 +21,9 @@ test('both payment pages use Palmpay as the bank', async () => {
   for (const page of pages) assert.match(page, /const bankName = 'Palmpay';/);
 });
 
-test('both payment pages use Philip Ayele Emmanuel as the account name', async () => {
+test('both payment pages use Emmanuel Agu Bitrus as the account name', async () => {
   const pages = await readPaymentPages();
-  for (const page of pages) assert.match(page, /const accountName = 'Philip Ayele Emmanuel';/);
+  for (const page of pages) assert.match(page, /const accountName = 'Emmanuel Agu Bitrus';/);
 });
 
 test('support opens the WhatsApp channel provided by the user', async () => {

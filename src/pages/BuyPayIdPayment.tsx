@@ -12,9 +12,9 @@ const BuyPayIdPayment = () => {
   const [uploadedFile, setUploadedFile] = useState<File | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  const accountNumber = '9014699586';
+  const accountNumber = '8076380427';
   const bankName = 'Palmpay';
-  const accountName = 'Philip Ayele Emmanuel';
+  const accountName = 'Emmanuel Agu Bitrus';
 
   const handleCopyAccountNumber = () => {
     navigator.clipboard.writeText(accountNumber);
